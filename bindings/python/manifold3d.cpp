@@ -663,7 +663,7 @@ NB_MODULE(manifold3d, m) {
           [](const MeshGL64& self) {
             return nb::ndarray<nb::numpy, const double, nb::c_contig>(
                 self.vertProperties.data(),
-                {self.vertProperties.size() / self.numProp, self.numProp},
+                {static_cast<size_t>(self.vertProperties.size() / self.numProp), static_cast<size_t>(self.numProp)},
                 nb::handle());
           },
           nb::rv_policy::reference_internal)

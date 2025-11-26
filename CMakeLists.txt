@@ -136,7 +136,7 @@ if(EMSCRIPTEN)
     add_link_options(-fexceptions)
     add_link_options(-sDISABLE_EXCEPTION_CATCHING=0)
   endif()
-  set(MANIFOLD_PYBIND OFF)
+  # set(MANIFOLD_PYBIND OFF)
   set(BUILD_SHARED_LIBS OFF)
 endif()
 
